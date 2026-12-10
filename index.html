@@ -15,12 +15,13 @@
 
   <style>
     .news-container {
-      height: 150px;
-      overflow-y: scroll;
+      max-height: 150px;
+      overflow-y: auto;
       overflow-x: hidden;
       margin-top: 15px;
       padding-right: 10px;
       scrollbar-width: thin;
+      scrollbar-color: #b0b0b0 #f1f1f1;
     }
 
     .news-container::-webkit-scrollbar {
@@ -44,6 +45,7 @@
     .news-table {
       width: 100%;
       border-spacing: 0;
+      border-collapse: collapse;
       line-height: 1.6;
     }
 
@@ -51,14 +53,13 @@
       width: 115px;
       white-space: nowrap;
       vertical-align: top;
-      padding-right: 15px;
-      padding-bottom: 12px;
+      padding: 0 15px 12px 0;
       font-weight: bold;
     }
 
     .news-content {
       vertical-align: top;
-      padding-bottom: 12px;
+      padding: 0 0 12px 0;
     }
   </style>
 
@@ -161,8 +162,9 @@
 
                       <!-- Add future news here, newest first -->
 
-                      <tr>
+                      <!-- News Item 1 -->
 
+                      <tr>
                         <td class="news-date">
                           Oct 27, 2026
                         </td>
@@ -173,7 +175,15 @@
                           has been accepted for oral presentation at
                           <strong>MVIP 2026</strong>.
                         </td>
+                      </tr>
 
+
+                      <!-- News Item 2 (Test) -->
+
+                      <tr>
+                        <td class="news-date">
+                          Oct 27, 2026
+                        </td>
 
                         <td class="news-content">
                           Our paper,
@@ -181,8 +191,15 @@
                           has been accepted for oral presentation at
                           <strong>MVIP 2026</strong>.
                         </td>
+                      </tr>
 
 
+                      <!-- News Item 3 (Test) -->
+
+                      <tr>
+                        <td class="news-date">
+                          Oct 27, 2026
+                        </td>
 
                         <td class="news-content">
                           Our paper,
@@ -190,7 +207,15 @@
                           has been accepted for oral presentation at
                           <strong>MVIP 2026</strong>.
                         </td>
+                      </tr>
 
+
+                      <!-- News Item 4 (Test) -->
+
+                      <tr>
+                        <td class="news-date">
+                          Oct 27, 2026
+                        </td>
 
                         <td class="news-content">
                           Our paper,
@@ -198,8 +223,15 @@
                           has been accepted for oral presentation at
                           <strong>MVIP 2026</strong>.
                         </td>
+                      </tr>
 
 
+                      <!-- News Item 5 (Test) -->
+
+                      <tr>
+                        <td class="news-date">
+                          Oct 27, 2026
+                        </td>
 
                         <td class="news-content">
                           Our paper,
@@ -207,7 +239,6 @@
                           has been accepted for oral presentation at
                           <strong>MVIP 2026</strong>.
                         </td>
-
                       </tr>
 
                     </tbody>
