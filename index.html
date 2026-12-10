@@ -12,6 +12,56 @@
   <link rel="stylesheet" type="text/css" href="style.css">
   <link rel="canonical" href="https://hpourv.github.io/">
   <link rel="shortcut icon" href="favicon.ico">
+
+  <style>
+    .news-container {
+      height: 150px;
+      overflow-y: scroll;
+      overflow-x: hidden;
+      margin-top: 15px;
+      padding-right: 10px;
+      scrollbar-width: thin;
+    }
+
+    .news-container::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .news-container::-webkit-scrollbar-track {
+      background: #f1f1f1;
+      border-radius: 4px;
+    }
+
+    .news-container::-webkit-scrollbar-thumb {
+      background: #b0b0b0;
+      border-radius: 4px;
+    }
+
+    .news-container::-webkit-scrollbar-thumb:hover {
+      background: #888;
+    }
+
+    .news-table {
+      width: 100%;
+      border-spacing: 0;
+      line-height: 1.6;
+    }
+
+    .news-date {
+      width: 115px;
+      white-space: nowrap;
+      vertical-align: top;
+      padding-right: 15px;
+      padding-bottom: 12px;
+      font-weight: bold;
+    }
+
+    .news-content {
+      vertical-align: top;
+      padding-bottom: 12px;
+    }
+  </style>
+
 </head>
 
 <body>
@@ -100,29 +150,35 @@
 
                 <heading>News</heading>
 
-                <div style="max-height:150px;
-                            overflow-y:auto;
-                            margin-top:10px;
-                            padding-right:10px;
-                            scrollbar-width:thin;">
+                <div class="news-container"
+                     tabindex="0"
+                     role="region"
+                     aria-label="News announcements">
 
-                  <ul style="padding-left:20px;
-                             line-height:1.6;
-                             margin-top:0;
-                             margin-bottom:0;">
+                  <table class="news-table">
 
-                    <!-- Add future news here, newest first -->
+                    <tbody>
 
-                    
-                    <li style="margin-bottom:8px;">
-                      <strong>[Oct 27, 2026]</strong>
-                      Our paper,
-                      <em>Rethinking Blind Deblurring with Diffusion Posterior Sampling</em>,
-                      has been accepted for oral presentation at
-                      <strong>MVIP 2026</strong>.
-                    </li>
+                      <!-- Add future news here, newest first -->
 
-                  </ul>
+                      <tr>
+
+                        <td class="news-date">
+                          Oct 27, 2026
+                        </td>
+
+                        <td class="news-content">
+                          Our paper,
+                          <em>Rethinking Blind Deblurring with Diffusion Posterior Sampling</em>,
+                          has been accepted for oral presentation at
+                          <strong>MVIP 2026</strong>.
+                        </td>
+
+                      </tr>
+
+                    </tbody>
+
+                  </table>
 
                 </div>
 
