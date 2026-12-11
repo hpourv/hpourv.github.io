@@ -1,66 +1,141 @@
+/* General Typography */
+
+body, td, th, tr, p, a, strong, heading, heading2, papertitle, name {
+  font-family: "TeXGyrePagella", "Palatino Linotype",
+               "Book Antiqua", Palatino, serif;
+}
+
+body, td, th, tr, p, a, strong {
+  font-size: 15px;
+}
+
+/* Links */
+
 a {
   text-decoration: none;
 }
 
-a:link {
+a:link,
+a:visited {
   color: #0055aa;
-  /*#07889b;*/
-  /*#1772d0;*/
 }
 
-a:focus, a:hover {
+a:focus,
+a:hover {
   color: #e37222;
-  /*#f7b733;*/
-  /*f09228;*/
   text-decoration: none;
 }
 
-body, td, th, tr, p, a {
-  font-family: "TeXGyrePagella", "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  /*'Lato', Verdana, Helvetica, sans-serif;*/
-  font-size: 15px;
-}
-
-strong {
-  font-family: "TeXGyrePagella", "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  /*'Lato', Verdana, Helvetica, sans-serif;*/
-  font-size: 15px;
-  /*14*/
-}
+/* Headings */
 
 heading {
-  font-family: "TeXGyrePagella", "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  /*'Lato', Verdana, Helvetica, sans-serif;*/
   font-size: 22px;
   color: red;
-  /*#e37222;*/
-  /*#fc4a1a;*/
 }
 
 heading2 {
-  font-family: "TeXGyrePagella", "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  /*'Lato', Verdana, Helvetica, sans-serif;*/
   font-size: 18px;
 }
 
 papertitle {
-  font-family: "TeXGyrePagella", "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  /*'Lato', Verdana, Helvetica, sans-serif;*/
   font-size: 15px;
-  /*14*/
   font-weight: 700;
 }
 
 name {
-  font-family: "TeXGyrePagella", "Palatino Linotype", "Book Antiqua", Palatino, serif;
-  /*'Lato', Verdana, Helvetica, sans-serif;*/
   font-size: 42px;
 }
+
+/* Lists */
 
 li:not(:last-child) {
   margin-top: 2px;
   margin-bottom: 5px;
 }
+
+/* Publications */
+
+.publication {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.publication-image {
+  flex: 0 0 180px;
+  width: 180px;
+}
+
+.publication-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.publication-info {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.6;
+}
+
+.publication-info strong {
+  font-size: 15px;
+}
+
+/* Scrollable News Section */
+
+.news-container {
+  max-height: 150px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  margin-top: 15px;
+  padding-right: 10px;
+  scrollbar-width: thin;
+  scrollbar-color: #b0b0b0 #f1f1f1;
+}
+
+.news-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.news-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.news-container::-webkit-scrollbar-thumb {
+  background: #b0b0b0;
+  border-radius: 4px;
+}
+
+.news-container::-webkit-scrollbar-thumb:hover {
+  background: #888;
+}
+
+.news-table {
+  width: 100%;
+  border-spacing: 0;
+  border-collapse: collapse;
+  line-height: 1.6;
+}
+
+.news-date {
+  width: 115px;
+  white-space: nowrap;
+  vertical-align: top;
+  padding: 0 15px 12px 0;
+  font-weight: bold;
+}
+
+.news-content {
+  vertical-align: top;
+  padding: 0 0 12px 0;
+}
+
+/* Image Transitions */
 
 .one {
   width: 160px;
@@ -73,40 +148,58 @@ li:not(:last-child) {
   height: 160px;
   position: absolute;
   transition: opacity 0.2s ease-in-out;
-  -moz-transition: opacity 0.2s ease-in-out;
-  -webkit-transition: opacity 0.2s ease-in-out;
 }
 
 .fade {
   transition: opacity 0.2s ease-in-out;
-  -moz-transition: opacity 0.2s ease-in-out;
-  -webkit-transition: opacity 0.2s ease-in-out;
 }
 
 span.highlight {
   background-color: #ffffd0;
 }
 
-@media screen {
-  /* Leading rule */
-  html {
-    -webkit-filter: brightness(110%) contrast(90%) grayscale(20%) sepia(10%) !important;
-  }
+/* Page Appearance */
 
-  /* Text contrast */
-  html {
-    text-shadow: 0 0 0 !important;
-  }
-
-  /* Full screen */
-  *:-webkit-full-screen, *:-webkit-full-screen * {
-    -webkit-filter: none !important;
-  }
-
-  /* Page background */
-  html {
-    background: white !important;
-  }
+html {
+  background-color: white;
 }
 
-/*# sourceMappingURL=style.css.map */
+body {
+  color: #222;
+}
+
+/* Responsive Layout */
+
+@media screen and (max-width: 600px) {
+
+  name {
+    font-size: 32px;
+  }
+
+  .publication {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 30px;
+  }
+
+  .publication-image {
+    flex: none;
+    width: 100%;
+    max-width: 220px;
+  }
+
+  .publication-info {
+    width: 100%;
+  }
+
+  .news-date {
+    width: auto;
+    padding-right: 10px;
+    font-size: 13px;
+  }
+
+  .news-content {
+    font-size: 14px;
+  }
+}
