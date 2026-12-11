@@ -66,8 +66,8 @@ li:not(:last-child) {
 /* Fixed-width image column */
 
 .publication-image {
-  flex: 0 0 300px;
-  width: 300px;
+  flex: 0 0 350px;
+  width: 350px;
   min-width: 0;
   display: flex;
   align-items: center;
