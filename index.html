@@ -1,4 +1,3 @@
-
 <!DOCTYPE HTML>
 <html lang="en">
 
@@ -12,57 +11,6 @@
   <link rel="stylesheet" type="text/css" href="style.css">
   <link rel="canonical" href="https://hpourv.github.io/">
   <link rel="shortcut icon" href="favicon.ico">
-
-  <style>
-    .news-container {
-      max-height: 150px;
-      overflow-y: auto;
-      overflow-x: hidden;
-      margin-top: 15px;
-      padding-right: 10px;
-      scrollbar-width: thin;
-      scrollbar-color: #b0b0b0 #f1f1f1;
-    }
-
-    .news-container::-webkit-scrollbar {
-      width: 6px;
-    }
-
-    .news-container::-webkit-scrollbar-track {
-      background: #f1f1f1;
-      border-radius: 4px;
-    }
-
-    .news-container::-webkit-scrollbar-thumb {
-      background: #b0b0b0;
-      border-radius: 4px;
-    }
-
-    .news-container::-webkit-scrollbar-thumb:hover {
-      background: #888;
-    }
-
-    .news-table {
-      width: 100%;
-      border-spacing: 0;
-      border-collapse: collapse;
-      line-height: 1.6;
-    }
-
-    .news-date {
-      width: 115px;
-      white-space: nowrap;
-      vertical-align: top;
-      padding: 0 15px 12px 0;
-      font-weight: bold;
-    }
-
-    .news-content {
-      vertical-align: top;
-      padding: 0 0 12px 0;
-    }
-  </style>
-
 </head>
 
 <body>
@@ -112,22 +60,19 @@
 
               <p align="center">
 
-                
-                  
                 <a href="https://x.com/hpourv">X</a>
-                
 
                 &nbsp;/&nbsp;
-                <a href="https://scholar.google.com/citations?user=SGy0Gj4AAAAJ&hl=en">Google Scholar
-                
+
+                <a href="https://scholar.google.com/citations?user=SGy0Gj4AAAAJ&hl=en">Google Scholar</a>
 
                 &nbsp;/&nbsp;
+
                 <a href="CV.pdf">CV</a>
-                
 
                 <br>
 
-                <small>Latest update on December 10, 2026.</small>
+                <small>Latest update on December 11, 2026.</small>
 
               </p>
 
@@ -160,24 +105,30 @@
                       <!-- Add future news here, newest first -->
 
                       <!-- News Item 1 -->
-                      
-                       <tr>
-                         <td class="news-date">
-                           Nov 12, 2026
+
+                      <tr>
+
+                        <td class="news-date">
+                          Nov 12, 2026
                         </td>
 
                         <td class="news-content">
                           I presented our work
                           <em>Rethinking Blind Deblurring with Diffusion Posterior Sampling</em>
                           at the <strong>MVIP 2026</strong> Conference.
-                         [<a href="https://drive.google.com/file/d/1qToqVGxURP-xCz9oGH0MQpXEBO5Oggjd/view"
-                           target="_blank"
-                         rel="noopener noreferrer">Slides</a>]
+
+                          [<a href="https://drive.google.com/file/d/1qToqVGxURP-xCz9oGH0MQpXEBO5Oggjd/view"
+                              target="_blank"
+                              rel="noopener noreferrer">Slides</a>]
                         </td>
+
                       </tr>
 
 
+                      <!-- News Item 2 -->
+
                       <tr>
+
                         <td class="news-date">
                           Oct 27, 2026
                         </td>
@@ -188,6 +139,7 @@
                           has been accepted for oral presentation at
                           <strong>MVIP 2026</strong>.
                         </td>
+
                       </tr>
 
                     </tbody>
@@ -216,68 +168,110 @@
 
                 <br><br>
 
+
                 <!-- Publication 1 -->
 
-                <div style="line-height:1.6;">
+                <div class="publication">
 
-                  <strong>
-                    Rethinking Blind Deblurring with Diffusion Posterior Sampling
-                  </strong>
+                  <!-- Publication Image -->
 
-                  <br>
+                  <div class="publication-image">
 
-                  Mohammad Hoseinpour,
-                  Ali Aghagolzadeh
+                    <img src="images/blind-deblurring.png"
+                         alt="Blind image deblurring results"
+                         loading="lazy">
 
-                  <br>
+                  </div>
 
-                  <em>
-                    International Conference on Machine Vision
-                    and Image Processing (MVIP)
-                  </em>, 2026.
 
-                  <br>
+                  <!-- Publication Information -->
 
-                  <a href="https://drive.google.com/file/d/135qVlS_BZSuXK109tV6Lxcx0OTrIflaU/view?usp=sharing"
-                     target="_blank"
-                     rel="noopener noreferrer">[Link]</a>
+                  <div class="publication-info">
+
+                    <strong>
+                      Rethinking Blind Deblurring with Diffusion Posterior Sampling
+                    </strong>
+
+                    <br>
+
+                    <strong>Mohammad Hoseinpour</strong>,
+                    Ali Aghagolzadeh
+
+                    <br>
+
+                    <em>
+                      International Conference on Machine Vision
+                      and Image Processing (MVIP)
+                    </em>, 2026.
+
+                    <br>
+
+                    <a href="https://drive.google.com/file/d/135qVlS_BZSuXK109tV6Lxcx0OTrIflaU/view?usp=sharing"
+                       target="_blank"
+                       rel="noopener noreferrer">[Paper]</a>
+
+                    <a href="https://github.com/hpourv/improved-blinddps"
+                       target="_blank"
+                       rel="noopener noreferrer">[Code]</a>
+
+                    <a href="https://drive.google.com/file/d/1qToqVGxURP-xCz9oGH0MQpXEBO5Oggjd/view"
+                       target="_blank"
+                       rel="noopener noreferrer">[Slides]</a>
+
+                  </div>
 
                 </div>
 
-                <br>
 
                 <!-- Publication 2 -->
 
-                <div style="line-height:1.6;">
+                <div class="publication">
 
-                  <strong>
-                    Privacy-Preserving and Approximately Truthful
-                    Local Electricity Markets: A Differentially
-                    Private VCG Mechanism
-                  </strong>
+                  <!-- Publication Image -->
 
-                  <br>
+                  <div class="publication-image">
 
-                  Milad Hoseinpour,
-                  Mohammad Hoseinpour,
-                  Mahdi Haghifam,
-                  Mahmoud-Reza Haghifam
+                    <img src="images/private-electricity-market.png"
+                         alt="Privacy-preserving local electricity market"
+                         loading="lazy">
 
-                  <br>
+                  </div>
 
-                  <em>IEEE Transactions on Smart Grid</em>, 2023.
 
-                  <br>
+                  <!-- Publication Information -->
 
-                  <a href="https://ieeexplore.ieee.org/document/10201886"
-                     target="_blank"
-                     rel="noopener noreferrer">[Link]</a>
+                  <div class="publication-info">
+
+                    <strong>
+                      Privacy-Preserving and Approximately Truthful
+                      Local Electricity Markets: A Differentially
+                      Private VCG Mechanism
+                    </strong>
+
+                    <br>
+
+                    Milad Hoseinpour,
+                    <strong>Mohammad Hoseinpour</strong>,
+                    Mahdi Haghifam,
+                    Mahmoud-Reza Haghifam
+
+                    <br>
+
+                    <em>IEEE Transactions on Smart Grid</em>, 2023.
+
+                    <br>
+
+                    <a href="https://ieeexplore.ieee.org/document/10201886"
+                       target="_blank"
+                       rel="noopener noreferrer">[Paper]</a>
+
+                  </div>
 
                 </div>
 
-                <br>
 
                 <!-- Add future publications here -->
+
 
               </td>
             </tr>
