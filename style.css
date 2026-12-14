@@ -1,4 +1,7 @@
-/* General Typography */
+
+/* ==================================================
+   General Typography
+   ================================================== */
 
 body, td, th, tr, p, a, strong, heading, heading2, papertitle, name {
   font-family: "TeXGyrePagella", "Palatino Linotype",
@@ -9,7 +12,10 @@ body, td, th, tr, p, a, strong {
   font-size: 15px;
 }
 
-/* Links */
+
+/* ==================================================
+   Links
+   ================================================== */
 
 a {
   text-decoration: none;
@@ -26,7 +32,10 @@ a:hover {
   text-decoration: none;
 }
 
-/* Headings */
+
+/* ==================================================
+   Headings
+   ================================================== */
 
 heading {
   font-size: 22px;
@@ -46,14 +55,20 @@ name {
   font-size: 42px;
 }
 
-/* Lists */
+
+/* ==================================================
+   Lists
+   ================================================== */
 
 li:not(:last-child) {
   margin-top: 2px;
   margin-bottom: 5px;
 }
 
-/* Publications */
+
+/* ==================================================
+   Publications
+   ================================================== */
 
 .publication {
   display: flex;
@@ -63,7 +78,8 @@ li:not(:last-child) {
   overflow: visible;
 }
 
-/* Fixed-width image column */
+
+/* Fixed-width publication image column */
 
 .publication-image {
   flex: 0 0 350px;
@@ -76,7 +92,8 @@ li:not(:last-child) {
   overflow: visible;
 }
 
-/* Independently adjustable image size */
+
+/* Independently adjustable publication images */
 
 .publication-image img {
   display: block;
@@ -86,30 +103,30 @@ li:not(:last-child) {
   flex-shrink: 0;
   object-fit: contain;
   border-radius: 4px;
-  position: relative;
   cursor: zoom-in;
-
-  transition: transform 0.3s ease-in-out,
-              box-shadow 0.3s ease-in-out;
-
-  transform-origin: left center;
+  position: relative;
+  transform: none;
+  box-shadow: none;
 }
 
-/* Publication Image Click Zoom */
 
-.publication-image.zoomed {
-  z-index: 1000;
+/* Explicitly disable hover zoom */
+
+.publication-image img:hover {
+  transform: none;
+  box-shadow: none;
 }
 
-.publication-image img.zoomed {
-  transform: scale(2);
-  z-index: 1001;
-  background-color: white;
-  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.25);
-  cursor: zoom-out;
+
+/* Keyboard accessibility */
+
+.publication-image img:focus-visible {
+  outline: 2px solid #0055aa;
+  outline-offset: 4px;
 }
 
-/* Publication text */
+
+/* Publication information */
 
 .publication-info {
   flex: 1;
@@ -121,17 +138,108 @@ li:not(:last-child) {
   font-size: 15px;
 }
 
-/* Scrollable News Section */
+
+/* ==================================================
+   Publication Image Click-to-Zoom Lightbox
+   ================================================== */
+
+#image-lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  z-index: 99999;
+
+  background-color: rgba(0, 0, 0, 0.85);
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+  box-sizing: border-box;
+
+  overflow: hidden;
+  cursor: zoom-out;
+}
+
+
+/* Display lightbox only after clicking an image */
+
+#image-lightbox.active {
+  display: flex;
+}
+
+
+/* Enlarged publication image */
+
+#image-lightbox img {
+  display: block;
+
+  width: 90vw;
+  height: auto;
+
+  max-width: 100%;
+  max-height: 90vh;
+
+  object-fit: contain;
+
+  background-color: white;
+  border-radius: 4px;
+
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+
+  cursor: zoom-out;
+
+  animation: imageZoomIn 0.25s ease-out;
+}
+
+
+/* Smooth zoom-in animation */
+
+@keyframes imageZoomIn {
+
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+}
+
+
+/* Prevent page scrolling while lightbox is open */
+
+body.lightbox-open {
+  overflow: hidden;
+}
+
+
+/* ==================================================
+   Scrollable News Section
+   ================================================== */
 
 .news-container {
   max-height: 150px;
+
   overflow-y: auto;
   overflow-x: hidden;
+
   margin-top: 15px;
   padding-right: 10px;
+
   scrollbar-width: thin;
   scrollbar-color: #b0b0b0 #f1f1f1;
 }
+
+
+/* Scrollbar styling */
 
 .news-container::-webkit-scrollbar {
   width: 6px;
@@ -150,6 +258,9 @@ li:not(:last-child) {
 .news-container::-webkit-scrollbar-thumb:hover {
   background: #888;
 }
+
+
+/* News table */
 
 .news-table {
   width: 100%;
@@ -171,7 +282,10 @@ li:not(:last-child) {
   padding: 0 0 12px 0;
 }
 
-/* Image Transitions */
+
+/* ==================================================
+   Image Transitions
+   ================================================== */
 
 .one {
   width: 160px;
@@ -194,7 +308,10 @@ span.highlight {
   background-color: #ffffd0;
 }
 
-/* Page Appearance */
+
+/* ==================================================
+   Page Appearance
+   ================================================== */
 
 html {
   background-color: white;
@@ -204,7 +321,10 @@ body {
   color: #222;
 }
 
-/* Responsive Layout */
+
+/* ==================================================
+   Responsive Layout
+   ================================================== */
 
 @media screen and (max-width: 600px) {
 
@@ -227,11 +347,9 @@ body {
   }
 
   .publication-image img {
-    transform-origin: center center;
-  }
-
-  .publication-image img.zoomed {
-    transform: scale(1.2);
+    max-width: 100%;
+    height: auto;
+    cursor: zoom-in;
   }
 
   .publication-info {
@@ -247,13 +365,38 @@ body {
   .news-content {
     font-size: 14px;
   }
+
+  /* Mobile lightbox */
+
+  #image-lightbox {
+    padding: 10px;
+  }
+
+  #image-lightbox img {
+    width: 95vw;
+    max-width: 100%;
+    max-height: 90vh;
+  }
+
 }
 
-/* Reduced Motion Accessibility */
+
+/* ==================================================
+   Reduced Motion Accessibility
+   ================================================== */
 
 @media (prefers-reduced-motion: reduce) {
 
   .publication-image img {
+    transition: none;
+  }
+
+  #image-lightbox img {
+    animation: none;
+  }
+
+  .two,
+  .fade {
     transition: none;
   }
 
