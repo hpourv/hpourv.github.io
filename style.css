@@ -95,21 +95,18 @@ li:not(:last-child) {
   transform-origin: left center;
 }
 
-/* Publication Image Hover Zoom */
+/* Publication Image Click Zoom */
 
-@media (hover: hover) and (pointer: fine) {
+.publication-image.zoomed {
+  z-index: 1000;
+}
 
-  .publication-image:hover {
-    z-index: 1000;
-  }
-
-  .publication-image img:hover {
-    transform: scale(2);
-    z-index: 1001;
-    background-color: white;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.25);
-  }
-
+.publication-image img.zoomed {
+  transform: scale(2);
+  z-index: 1001;
+  background-color: white;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.25);
+  cursor: zoom-out;
 }
 
 /* Publication text */
@@ -230,12 +227,11 @@ body {
   }
 
   .publication-image img {
-    cursor: default;
+    transform-origin: center center;
   }
 
-  .publication-image img:hover {
-    transform: none;
-    box-shadow: none;
+  .publication-image img.zoomed {
+    transform: scale(1.2);
   }
 
   .publication-info {
